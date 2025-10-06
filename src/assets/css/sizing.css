@@ -1,0 +1,34 @@
+/* Sizing Variables */
+
+/* Base: 1rem = 16px, step: 0.25rem = 4px */
+
+:root {
+  /* Extra Small Sizes */
+  --sizing-3xs: 0.25rem;   /* 4px */
+  --sizing-2xs: 0.5rem;    /* 8px */
+  --sizing-xs: 0.75rem;    /* 12px */
+
+  /* Small to Medium Sizes */
+  --sizing-s: 0.9375rem;   /* 15px */
+  --sizing-m: 1rem;        /* 16px */
+
+  /* Medium to Large Sizes */
+  --sizing-l: 1.25rem;     /* 20px */
+  --sizing-xl: 1.5rem;     /* 24px */
+  --sizing-2xl: 1.75rem;   /* 28px */
+  --sizing-3xl: 2rem;      /* 32px */
+  --sizing-4xl: 2.5rem;    /* 40px */
+  --sizing-5xl: 3.75rem;   /* 60px */
+
+  /* Extra Large Sizes */
+  --sizing-6xl: 7.5rem;    /* 120px */
+  --sizing-7xl: 10rem;     /* 160px */
+  --sizing-8xl: 12.5rem;   /* 200px */
+  --sizing-9xl: 15.625rem; /* 250px */
+  --sizing-10xl: 31.25rem; /* 500px */
+  --sizing-11xl: 50rem;    /* 800px */
+  --sizing-12xl: 62.5rem;  /* 1000px */
+  --sizing-13xl: 75rem;    /* 1200px */
+  --sizing-14xl: 80rem;    /* 1280px */
+  --sizing-15xl: 87.5rem;  /* 1400px */
+}

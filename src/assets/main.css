@@ -1,0 +1,17 @@
+@import url('./base.css');
+
+#app {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  font-weight: normal;
+}
+
+@media (width >= 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+}

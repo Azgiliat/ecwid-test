@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        VITE_ECWID_STORE_ID: ${VITE_ECWID_STORE_ID}
+        VITE_ECWID_TOKEN: ${VITE_ECWID_TOKEN}
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    container_name: ecwid-app

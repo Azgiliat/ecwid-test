@@ -1,0 +1,90 @@
+/* Color Variables */
+:root {
+  /* Base Colors - White Variants */
+  --color-white: #fff;
+  --color-white-soft: #f8f8f8;
+  --color-white-mute: #f2f2f2;
+  --color-gray-light: #f5f5f5;
+  --color-gray-lighter: #f0f0f0;
+  --color-gray-lightest: #e0e0e0;
+
+  /* Base Colors - Black/Gray Variants */
+  --color-black: #181818;
+  --color-black-soft: #222;
+  --color-black-mute: #282828;
+  --color-gray-dark: #333;
+  --color-gray-darker: #555;
+  --color-gray-darkest: #666;
+
+  /* Border Colors */
+  --color-border: #ddd;
+
+  /* Blue Variants - Primary */
+  --color-blue-primary: #1976d2;
+  --color-blue-primary-hover: #1565c0;
+  --color-indigo: #2c3e50;
+
+  /* Green Variants */
+  --color-green-primary: #2e7d32;
+  --color-green-link: hsl(160deg 100% 37% / 100%);
+  --color-green-link-hover: hsl(160deg 100% 37% / 20%);
+
+  /* Red Variants */
+  --color-red-primary: #d32f2f;
+  --color-red-primary-hover: #c62828;
+
+  /* Gray Variants - UI */
+  --color-gray-medium: #757575;
+  --color-gray-medium-hover: #616161;
+
+  /* Divider Colors with Opacity */
+  --color-divider-light-1: rgb(60 60 60 / 29%);
+  --color-divider-light-2: rgb(60 60 60 / 12%);
+  --color-divider-dark-1: rgb(84 84 84 / 65%);
+  --color-divider-dark-2: rgb(84 84 84 / 48%);
+
+  /* Text Colors */
+  --color-text-light-1: var(--color-indigo);
+  --color-text-light-2: rgb(60 60 60 / 66%);
+  --color-text-dark-1: var(--color-white);
+  --color-text-dark-2: rgb(235 235 235 / 64%);
+
+  /* Modal Overlay */
+  --color-overlay: rgb(0 0 0 / 50%);
+  --color-overlay-light: rgb(0 0 0 / 10%);
+  --color-overlay-medium: rgb(0 0 0 / 20%);
+
+  /* White with Opacity */
+  --color-white-alpha-10: rgb(255 255 255 / 10%);
+
+  /* Semantic Color Variables for Light Mode */
+  --color-background: var(--color-white);
+  --color-background-soft: var(--color-white-soft);
+  --color-background-mute: var(--color-white-mute);
+  --color-border-default: var(--color-divider-light-2);
+  --color-border-hover: var(--color-divider-light-1);
+  --color-heading: var(--color-text-light-1);
+  --color-text: var(--color-text-light-1);
+}
+
+/* @media (prefers-color-scheme: dark) { */
+
+/*  :root { */
+
+/*    --color-background: var(--color-black); */
+
+/*    --color-background-soft: var(--color-black-soft); */
+
+/*    --color-background-mute: var(--color-black-mute); */
+
+/*    --color-border-default: var(--color-divider-dark-2); */
+
+/*    --color-border-hover: var(--color-divider-dark-1); */
+
+/*    --color-heading: var(--color-text-dark-1); */
+
+/*    --color-text: var(--color-text-dark-2); */
+
+/*  } */
+
+/* } */
